@@ -1,0 +1,102 @@
+version: v0.4
+project:
+  name: A quadratic threshold for unequal qubit depolarizing channels
+  description: >-
+    Lean classifies the quadratic operator bound for independent qubit
+    depolarizing channels of any positive block length. Each visibility
+    is zero or in [26430389/37500000, 1]. At every coefficient c from
+    1/2 through 1/2 + 2576179/10^15 the bound holds exactly when at most
+    two visibilities are nonzero and each squared visibility is at most c.
+    In this same range, if at most two sites are active and all visibilities
+    are at most 1/√2, no joint input with any finite reference yields a
+    CHSH score above two. The comparison extends the paper's equal-channel
+    results. It makes no assertion of operational capacity, distillation
+    or a three-use CHSH violation.
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [quant-ph]
+  msc2020: [81P45, 81P94]
+sources:
+- title: A Universal Quadratic Criterion and Three-Use Witness Prove Positive Depolarizing Capacity and Dimension-Free Distillation
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25162752
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25162752
+  relationship: adapts
+  note: >-
+    Version 1.04, Sections 2.1, 4.1, 6.1, 6.5, 6.6 and 8. The finite
+    matrix equivalence, CHSH consequence, two-use estimate and strict
+    lower endpoint of the optimized three-use Sylvester bracket supply
+    the ingredients. The heterogeneous classification is an extension.
+- title: Proposed Experiment to Test Local Hidden-Variable Theories
+  authors: [J. F. Clauser, M. A. Horne, A. Shimony, R. A. Holt]
+  id: 10.1103/PhysRevLett.23.880
+  type: paper
+  location: https://doi.org/10.1103/PhysRevLett.23.880
+  relationship: background
+  note: >-
+    Origin of the CHSH test. The formal statement takes the supremum
+    over four Hermitian contractions on the reference and output.
+status:
+  completeness: partial
+  scope: >-
+    BlockThreshold.depolarizing_block_threshold is the sole comparison.
+    Its only inputs are the length, the site visibilities and their range
+    conditions. RegistryChallenge has one deliberate comparison placeholder.
+    RegistrySolution and the supporting library have no open proofs or
+    custom axioms. The 12 supporting declarations lie outside the comparison.
+    The Gaussian transfer and coding, one-way protocols and hashing, and
+    Dicke moment assumptions in separate supporting results are not
+    hypotheses of this theorem.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    tool_setup: >-
+      Under the author's direction, OpenAI Codex developed the heterogeneous
+      block theorem and proof and prepared the comparison. Google Gemini
+      developed the supporting library. Separate sessions of OpenAI Codex
+      and Google Gemini reviewed the statement and scope independently of
+      the authoring sessions. No human proof review is claimed.
+fidelity:
+  divergences: >-
+    The paper considers identical uses. The proof handles unequal
+    visibilities and completely depolarizing sites by local channel
+    simulation. It uses the exact full eight-by-eight Sylvester certificate
+    from the supporting library for the same tilted pair as the paper's
+    spin-block calculation. The margin uses the optimized bracket.
+    No general threshold is asserted for positive visibilities below
+    26430389/37500000. Test length has no claimed interpretation as code
+    length. The operational deductions in the paper are outside the target.
+review:
+  status: agent-reviewed
+  reviewers:
+  - OpenAI Codex
+  - Google Gemini
+  notes: >-
+    Independent sessions checked the matrix definitions, the visibility
+    restrictions in both clauses, the strict certificate at the closed
+    coefficient endpoint and the scope of the CHSH statement.
+alignment:
+  namespace: BlockThreshold
+  statements:
+  - source: >-
+      For n positive and real site visibilities t_i each zero or in
+      [26430389/37500000,1], let F be the tensor product of the maps
+      D_t(X) = t X + (1−t) Tr(X) I/2 on complex two-by-two matrices.
+      For each 1/2 ≤ c ≤ 1/2 + 2576179/10^15, the inequality
+      F(Z) F(Z)† ≤ c F(ZZ† + Z†Z) for all complex output matrices Z
+      holds if and only if at most two sites have nonzero visibility and
+      t_i² ≤ c for all i from zero through n−1. Under the same visibility
+      conditions, if at most two sites have nonzero visibility and each
+      t_i ≤ 1/√2, then for every finite reference dimension r and every
+      positive semidefinite matrix of trace one on the joint system, the
+      CHSH score after applying the identity on the reference and F on
+      the block is at most two.
+    lean: BlockThreshold.depolarizing_block_threshold
+    module: RegistryChallenge
+    status: proved

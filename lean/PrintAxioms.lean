@@ -1,0 +1,21 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import DepolarizingCriterion.Paper.Statements
+import RegistrySolution
+
+#check @BlockThreshold.depolarizing_block_threshold
+#print axioms BlockThreshold.depolarizing_block_threshold
+
+#print axioms DepolarizingCriterion.c01_quadratic_criterion_equivalence
+#print axioms DepolarizingCriterion.c02_phase_cancellation_and_trichotomy
+#print axioms DepolarizingCriterion.c03_yu_gaussian_input_analytic_core
+#print axioms DepolarizingCriterion.c04_chsh_violation_breaks_quadratic_criterion
+#print axioms DepolarizingCriterion.c05_dimension_free_chsh_distillation_bounds
+#print axioms DepolarizingCriterion.c06_zero_capacity_classes_and_superactivation
+#print axioms DepolarizingCriterion.c07_depolarizing_one_two_use_obstruction_and_antideg
+#print axioms DepolarizingCriterion.c08_repetition_subspace_obstruction
+#print axioms DepolarizingCriterion.c09_product_base_factor_removal
+#print axioms DepolarizingCriterion.c10_three_use_w3_quintic_violation
+#print axioms DepolarizingCriterion.c11_tilted_integer_certificate_and_werner_corollary
+#print axioms DepolarizingCriterion.c12_equatorial_dicke_algebra_and_asymptotics
