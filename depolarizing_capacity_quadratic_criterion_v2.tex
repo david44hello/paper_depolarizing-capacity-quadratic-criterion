@@ -39,13 +39,18 @@
 
 \begin{center}
 \vspace{-1.2\baselineskip}
-\footnotesize First version: December 13, 2026. This version: December 13, 2026.
+\footnotesize $\vphantom{1}$First version: December 13, 2026.\footnotemark\quad This version: December 17, 2026.
 \end{center}
 \vspace{0.3\baselineskip}
 
 \begin{abstract}
-We establish a universal quadratic operator criterion for vanishing unassisted quantum capacity across all finite-dimensional channels: $Q(\mathcal{N}) = 0$ if and only if every tensor power obeys a symmetrized-Schwarz inequality on output matrices, equivalently iff no finite-block orthonormal pair has transition ratio exceeding $1/2$, whose supremum follows an exact $\{0, 1/2, 1\}$ trichotomy. From this criterion we prove that every finite-dimensional bipartite state with CHSH score at least $2 + \delta$ ($\delta > 0$) has strictly positive bidirectional one-way distillable entanglement at a dimension-free rate $f(\delta) > 0$, and construct a single-use PPT-plus-erasure superactivation witness ($R = 763/1296 > 1/2$). For the qubit depolarizing channel, we prove exact one- and two-qubit obstructions at and above the one-use error threshold $p_0 \approx 0.2196699141$ ($0 \le t \le 1/\sqrt{2}$), then surpass $p_0$ using a three-use witness via a $W$-state quintic ($p \le 0.221389949561205$) and an explicit integer witness certifying $Q(\mathcal{D}_p) > 0$ for all $0 \le p \le 11069611/50000000 = 0.22139222$.
+We establish a universal quadratic operator criterion for vanishing unassisted quantum capacity across all finite-dimensional channels: $Q(\mathcal{N}) = 0$ if and only if every tensor power obeys a symmetrized-Schwarz inequality on output matrices, equivalently iff no finite-block orthonormal pair has transition ratio exceeding $1/2$, whose supremum follows an exact $\{0, 1/2, 1\}$ trichotomy. From this criterion we prove that every finite-dimensional bipartite state with CHSH score at least $2 + \delta$ ($\delta > 0$) has strictly positive bidirectional one-way distillable entanglement at a dimension-free rate $f(\delta) > 0$, and construct a single-use PPT-plus-erasure superactivation witness ($R = 763/1296 > 1/2$). For the qubit depolarizing channel, we prove exact one- and two-qubit obstructions at and above the one-use error threshold $p_0 \approx 0.2196699141$ ($0 \le t \le 1/\sqrt{2}$), then surpass $p_0$ using a three-use witness via a $W$-state quintic ($p \le 0.221389949561205$) and an explicit integer witness certifying $Q(\mathcal{D}_p) > 0$ for all $0 \le p \le 11069611/50000000 = 0.22139222$. Several steps of the proofs are verified in Lean.\footnotemark
 \end{abstract}
+\footnotetext[1]{Public chronology (all timestamps in UTC):\\
+\textbullet~\textbf{2026-12-13, 17:58 UTC --- v1 (GitHub):} first public release, on \href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion}{GitHub} with the \LaTeX{} source.\\
+\textbullet~\textbf{2026-12-13, 18:07 UTC --- v1 (Zenodo / DataCite DOI):} registered \href{https://doi.org/10.5281/zenodo.25162753}{doi:10.5281/zenodo.25162753} (latest version at \href{https://doi.org/10.5281/zenodo.25162752}{doi:10.5281/zenodo.25162752}).\\
+\textbullet~\textbf{2026-12-14, 01:22 UTC --- Lean~4 formalization (GitHub tag \texttt{v2.01}):} added the verified Lean~4 source at \href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v2.01/lean}{tag \texttt{v2.01}} (scope in footnote~2).}
+\footnotetext[2]{Several steps of the proofs are formalized in Lean~4 (zero custom axioms; checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; Lean source: {\def\UrlBreaks{\do\/\do\-\do\_}\url{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v2.01/lean}}). Details: twelve supporting theorems cover steps of Sections~2--9. Nine of them need no further assumptions, including the finite-block equivalence of Section~2.1, the CHSH bound of Section~4.1, the superactivation ratio $763/1296$ of Section~5, the one- and two-use bounds of Section~6.1, and the three-use violations of the quadratic criterion in Sections~6.4--6.6. The other three (Sections~2.2 and~2.4, Sections~4.2--4.4, and Section~7) reach their final conclusions under explicit hypotheses. A further theorem, proved in Lean without those hypotheses, extends the matrix bounds of Sections~2, 4, 6, and~8 to products of unequal qubit depolarizing channels. The transfer to coherent information, the coding theorem, the one-way protocols and hashing bound, and the moment estimates of Section~7.2 are not formalized, so positive quantum capacity and positive distillable entanglement are not proved end to end in Lean.}
 
 \section{Introduction and overview of main results}\label{sec:1}
 
@@ -1314,7 +1319,7 @@ All capacity and obstruction claims proved above rely exclusively on analytical 
 
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, steered by the author, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result and claim in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini.
 
 \begin{thebibliography}{99}
 
