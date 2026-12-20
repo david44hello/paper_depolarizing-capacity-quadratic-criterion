@@ -9,7 +9,7 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 - **Proof Package Generated:** `2026-12-20 13:27:41 UTC`
 - **Manifest (`SHA256SUMS.txt`) SHA-256:** `cca5f0532cab5626d0c80548d99dfd0a8b95c01a8262395957e8088d40d7d5bd`
 - **RFC 3161 Trusted Timestamp (Instant UTC):** **VERIFIED — 2026-12-20 13:27:35 UTC** (signed by DigiCert, serial `0x5D3BCE83CA99D01FED19BFF62080429A`; verified locally with OpenSSL against system CA root bundle)
-- **OpenTimestamps (Bitcoin Blockchain):** **Pending Bitcoin confirmation — submitted 2026-12-20 13:27 UTC** (4 public Bitcoin calendar(s) committed; Bitcoin block inclusion typically completes in 1–2 hours; not yet Bitcoin-confirmed)
+- **OpenTimestamps (Bitcoin Blockchain):** **Confirmed in Bitcoin block #980933 at 2026-12-20 13:53:16 UTC** (block hash `00000000000000000000ddc8ce194de66dd1a2ea01b998e54acb027bccdcaddf`; cryptographically verified merkle root)
 
 ## Certified Files & Exact SHA-256 Fingerprints
 | File | Size (bytes) | SHA-256 |
@@ -55,8 +55,8 @@ Only 32-byte SHA-256 hashes left the author's workstation to obtain these proofs
 ## Cryptographic Proof Files in This Folder
 - **RFC 3161 (`.tsr`):** `SHA256SUMS.txt.tsr` certifies `SHA256SUMS.txt` (SHA-256 `cca5f0532cab5626d0c80548d99dfd0a8b95c01a8262395957e8088d40d7d5bd`) at **`2026-12-20 13:27:35 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
 - **RFC 3161 (`.tsr`):** `depolarizing_capacity_quadratic_criterion_v3.pdf.tsr` certifies `depolarizing_capacity_quadratic_criterion_v3.pdf` (SHA-256 `b826c397251bbf22b3b008171234e201aca86b10030c2a200650d996ed1e5e9e`) at **`2026-12-20 13:27:35 UTC`** via DigiCert (`http://timestamp.digicert.com`), status: **VERIFIED**.
-- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `cca5f0532cab5626d0c80548d99dfd0a8b95c01a8262395957e8088d40d7d5bd`) — **Pending Bitcoin confirmation — submitted 2026-12-20 13:27 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
-- **OpenTimestamps (`.ots`):** `depolarizing_capacity_quadratic_criterion_v3.pdf.ots` certifies `depolarizing_capacity_quadratic_criterion_v3.pdf` (SHA-256 `b826c397251bbf22b3b008171234e201aca86b10030c2a200650d996ed1e5e9e`) — **Pending Bitcoin confirmation — submitted 2026-12-20 13:27 UTC** (calendars: `https://alice.btc.calendar.opentimestamps.org`, `https://bob.btc.calendar.opentimestamps.org`, `https://btc.calendar.catallaxy.com`, `https://finney.calendar.eternitywall.com`).
+- **OpenTimestamps (`.ots`):** `SHA256SUMS.txt.ots` certifies `SHA256SUMS.txt` (SHA-256 `cca5f0532cab5626d0c80548d99dfd0a8b95c01a8262395957e8088d40d7d5bd`) — **Confirmed in Bitcoin block #980933 at `2026-12-20 13:53:16 UTC`** (block `00000000000000000000ddc8ce194de66dd1a2ea01b998e54acb027bccdcaddf`).
+- **OpenTimestamps (`.ots`):** `depolarizing_capacity_quadratic_criterion_v3.pdf.ots` certifies `depolarizing_capacity_quadratic_criterion_v3.pdf` (SHA-256 `b826c397251bbf22b3b008171234e201aca86b10030c2a200650d996ed1e5e9e`) — **Confirmed in Bitcoin block #980933 at `2026-12-20 13:53:16 UTC`** (block `00000000000000000000ddc8ce194de66dd1a2ea01b998e54acb027bccdcaddf`).
 
 ## Public Links & Third-Party Web Archives
 - **Zenodo:** https://doi.org/10.5281/zenodo.25451464
