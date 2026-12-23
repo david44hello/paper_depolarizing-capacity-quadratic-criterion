@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this manuscript, please cite it as below."
 type: article
 title: "A Universal Quadratic Criterion and Three-Use Witness Prove Positive Depolarizing Capacity and Dimension-Free Distillation"
-version: "v3"
+version: "v4"
 date-released: "2026-12-20"
 doi: "10.5281/zenodo.25162752"
 url: "https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion"

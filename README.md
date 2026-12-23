@@ -1,24 +1,29 @@
 # A Universal Quadratic Criterion and Three-Use Witness Prove Positive Depolarizing Capacity and Dimension-Free Distillation
 
 **Author:** Dave Goel (ORCID: [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943))  
-**Version:** `v3` (First version: December 13, 2026; This version: December 20, 2026 UTC; mathematics unchanged since `v2`, Palomar registry link added)
-**Preprint:** [Zenodo (latest version): 10.5281/zenodo.25162752](https://doi.org/10.5281/zenodo.25162752) | [Hexagon 2612.01781](https://hexagonmath.org/2612.01781)
+**Version:** v4  
+**Permanent record:** https://mathpreprints.org/NHSAV.XZBSX  
+**Preprint (Zenodo, v4):** https://doi.org/10.5281/zenodo.25550554  
+**Preprint (Zenodo, all versions):** https://doi.org/10.5281/zenodo.25162752  
+**Preprint (Hexagon):** https://hexagonmath.org/2612.01781
 
 ## Summary
 
-We establish a universal quadratic operator criterion for vanishing unassisted quantum capacity across all finite-dimensional channels: Q(N) = 0 if and only if every tensor power obeys a symmetrized-Schwarz inequality on output matrices, equivalently iff no finite-block orthonormal pair has transition ratio exceeding 1/2, whose supremum follows an exact {0, 1/2, 1} trichotomy. From this criterion we prove that every finite-dimensional bipartite state with CHSH score at least 2 + δ (δ > 0) has strictly positive bidirectional one-way distillable entanglement at a dimension-free rate f(δ) > 0, and construct a single-use PPT-plus-erasure superactivation witness (R = 763/1296 > 1/2). For the qubit depolarizing channel, we prove exact one- and two-qubit obstructions at and above the one-use error threshold p_0 ≈ 0.2196699141 (0 ≤ t ≤ 1/√2), then surpass p_0 using a three-use witness via a W-state quintic (p ≤ 0.221389949561205) and an explicit integer witness certifying Q(D_p) > 0 for all 0 ≤ p ≤ 11069611/50000000 = 0.22139222. Key deductions and supporting results are verified in Lean.
+We establish a universal quadratic operator criterion for vanishing unassisted quantum capacity across all finite-dimensional channels: Q(N) = 0 if and only if every tensor power obeys a symmetrized-Schwarz inequality on output matrices, equivalently iff no finite-block orthonormal pair has transition ratio exceeding 1/2, whose supremum follows an exact {0, 1/2, 1} trichotomy. From this criterion we prove that every finite-dimensional bipartite state with CHSH score at least 2 + δ (δ > 0) has strictly positive bidirectional one-way distillable entanglement at a dimension-free rate f(δ) > 0, and construct a single-use PPT-plus-erasure superactivation witness (R = 763/1296 > 1/2). For the qubit depolarizing channel, we prove exact one- and two-qubit obstructions at and above the one-use error threshold p_0 ≈ 0.2196699141 (0 ≤ t ≤ 1/√2), then surpass p_0 using a three-use witness via a W-state quintic (p ≤ 0.221389949561205) and an explicit integer witness certifying Q(D_p) > 0 for all 0 ≤ p ≤ 11069611/50000000 = 0.22139222.
 
 ## Repository Contents
 
-- `depolarizing_capacity_quadratic_criterion_v3.pdf` — Manuscript (`v3`, 32 pages; MD5 `5f046ca51c283c7ab64ebcdd435beb2b`)
-- `depolarizing_capacity_quadratic_criterion_v3.tex` — Public LaTeX source (MD5 `672d3fe7d0cebc7fcc802e79ac35b845`)
+- `depolarizing_capacity_quadratic_criterion_v4.pdf` — preprint PDF (`v4`, 32 pages)
+- `depolarizing_capacity_quadratic_criterion_v4.tex` — LaTeX source (`v4`)
 - `verification/` — Nine numerical verification scripts and logs referenced in Appendix A (unchanged from v1)
 - `CITATION.cff` — Machine-readable citation metadata
 - `SHA256SUMS` — SHA-256 checksums for tracked files on `main`
 
-## Formal Verification Companion
+## Lean 4 Verification
 
-Key deductions and supporting results are formalized in Lean 4 at the tagged companion [`tree/v2.01/lean`](https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v2.01/lean) (Apache-2.0). The single theorem compared with `lake comparator` using `nanoda 0.4.32` and registered on Palomar at [`PALOMAR-2026-12-18-000027`](https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000027&version=1) (December 18, 2026) covers only the unequal qubit depolarizing channel threshold theorem; supporting declarations at `v2.01` remain separate from that single registered comparison.
+Lean 4 source: https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v2.01/lean (checked with `lake comparator` using `nanoda` 0.4.32; registered on Palomar at https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000027&version=1 ). The one checked statement (for products of qubit depolarizing channels with unequal visibilities, each zero or at least 26430389/37500000: the quadratic criterion with a constant c ≥ 1/2 very near 1/2 holds exactly when at most two visibilities are nonzero and none exceeds √c, and then visibilities up to 1/√2 give no CHSH score above 2, which extends matrix bounds in Sections 2, 4, 6, and 8) is proved unconditionally using only Lean's three standard axioms. The results of Sections 2–7 on capacity, distillation, superactivation, and Dicke states are not formalized as stated.
+
+The Lean folder also holds a library of supporting statements outside this check, listed in `lean/CLAIM_MAP.tsv` at tag `v2.01`.
 
 ## Rights
 

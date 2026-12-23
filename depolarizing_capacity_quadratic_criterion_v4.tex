@@ -33,25 +33,29 @@
 \subjclass[2020]{Primary 81P45, 94A40; Secondary 81P40, 46L07}
 \keywords{Quantum channel capacity, depolarizing channel, CHSH inequality, one-way entanglement distillation, superactivation, Dicke states}
 
+\usepackage{xurl}
 \begin{document}
 
 \maketitle
 
 \begin{center}
 \vspace{-1.2\baselineskip}
-\footnotesize $\vphantom{1}$First version: December 13, 2026.\footnotemark\quad This version: December 20, 2026.
+\footnotesize \href{https://doi.org/10.5281/zenodo.25162753}{December 13, 2026}\footnotemark[1] \textperiodcentered{} \href{https://mathpreprints.org/NHSAV.XZBSX}{mathpreprints.org/NHSAV.XZBSX}
 \end{center}
 \vspace{0.3\baselineskip}
 
 \begin{abstract}
-We establish a universal quadratic operator criterion for vanishing unassisted quantum capacity across all finite-dimensional channels: $Q(\mathcal{N}) = 0$ if and only if every tensor power obeys a symmetrized-Schwarz inequality on output matrices, equivalently iff no finite-block orthonormal pair has transition ratio exceeding $1/2$, whose supremum follows an exact $\{0, 1/2, 1\}$ trichotomy. From this criterion we prove that every finite-dimensional bipartite state with CHSH score at least $2 + \delta$ ($\delta > 0$) has strictly positive bidirectional one-way distillable entanglement at a dimension-free rate $f(\delta) > 0$, and construct a single-use PPT-plus-erasure superactivation witness ($R = 763/1296 > 1/2$). For the qubit depolarizing channel, we prove exact one- and two-qubit obstructions at and above the one-use error threshold $p_0 \approx 0.2196699141$ ($0 \le t \le 1/\sqrt{2}$), then surpass $p_0$ using a three-use witness via a $W$-state quintic ($p \le 0.221389949561205$) and an explicit integer witness certifying $Q(\mathcal{D}_p) > 0$ for all $0 \le p \le 11069611/50000000 = 0.22139222$. Key deductions and supporting results are verified in Lean.\footnotemark
+We establish a universal quadratic operator criterion for vanishing unassisted quantum capacity across all finite-dimensional channels: $Q(\mathcal{N}) = 0$ if and only if every tensor power obeys a symmetrized-Schwarz inequality on output matrices, equivalently iff no finite-block orthonormal pair has transition ratio exceeding $1/2$, whose supremum follows an exact $\{0, 1/2, 1\}$ trichotomy. From this criterion we prove that every finite-dimensional bipartite state with CHSH score at least $2 + \delta$ ($\delta > 0$) has strictly positive bidirectional one-way distillable entanglement at a dimension-free rate $f(\delta) > 0$, and construct a single-use PPT-plus-erasure superactivation witness ($R = 763/1296 > 1/2$). For the qubit depolarizing channel, we prove exact one- and two-qubit obstructions at and above the one-use error threshold $p_0 \approx 0.2196699141$ ($0 \le t \le 1/\sqrt{2}$), then surpass $p_0$ using a three-use witness via a $W$-state quintic ($p \le 0.221389949561205$) and an explicit integer witness certifying $Q(\mathcal{D}_p) > 0$ for all $0 \le p \le 11069611/50000000 = 0.22139222$.\hspace{0.2em}\footnotemark[2]
 \end{abstract}
-\footnotetext[1]{Public chronology (all timestamps in UTC):\\
-\textbullet~\textbf{2026-12-13, 17:58 UTC --- v1 (GitHub):} first public release, on \href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion}{GitHub} with the \LaTeX{} source.\\
-\textbullet~\textbf{2026-12-13, 18:07 UTC --- v1 (Zenodo / DataCite DOI):} registered \href{https://doi.org/10.5281/zenodo.25162753}{doi:10.5281/zenodo.25162753} (latest version at \href{https://doi.org/10.5281/zenodo.25162752}{doi:10.5281/zenodo.25162752}).\\
-\textbullet~\textbf{2026-12-14, 01:22 UTC --- Lean~4 formalization (GitHub tag \texttt{v2.01}):} added the verified Lean~4 source at \href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v2.01/lean}{tag \texttt{v2.01}} (scope in footnote~2).\\
-\textbullet~\textbf{2026-12-20 --- v3 (registry link added; mathematics unchanged):} Zenodo \href{https://doi.org/10.5281/zenodo.25451464}{doi:10.5281/zenodo.25451464}, GitHub \url{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v3} (\href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/main/timestamps}{timestamp proofs} on GitHub).}
-\footnotetext[2]{We verify key quadratic-criterion and witness deductions together with the unequal qubit depolarizing channel threshold and supporting algebraic steps in Lean~4. We checked only the unequal qubit depolarizing channel threshold theorem locally with \texttt{lake comparator} using \texttt{nanoda}~0.4.32 (zero custom axioms). Palomar registered that result at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000027&version=1} with Lean source at {\def\UrlBreaks{\do\/\do\-\do\_}\url{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v2.01/lean}} --- Details: twelve supporting theorems cover steps of Sections~2--9. Nine of them need no further assumptions, including the finite-block equivalence of Section~2.1, the CHSH bound of Section~4.1, the superactivation ratio $763/1296$ of Section~5, the one- and two-use bounds of Section~6.1, and the three-use violations of the quadratic criterion in Sections~6.4--6.6. The other three (Sections~2.2 and~2.4, Sections~4.2--4.4, and Section~7) reach their final conclusions under explicit hypotheses. A further theorem, proved in Lean without those hypotheses, extends the matrix bounds of Sections~2, 4, 6, and~8 to products of unequal qubit depolarizing channels. The transfer to coherent information, the coding theorem, the one-way protocols and hashing bound, and the moment estimates of Section~7.2 are not formalized, so positive quantum capacity and positive distillable entanglement are not proved end to end in Lean.}
+\footnotetext[1]{\raggedright Public chronology (UTC; \href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/main/timestamps}{timestamp proofs} on GitHub):
+\begin{itemize}[leftmargin=1.05em,topsep=0.5pt,itemsep=0.2pt,parsep=0pt]\raggedright
+\item \textbf{2026-12-13, 18:07 UTC} --- v1.04: \href{https://doi.org/10.5281/zenodo.25162753}{doi:10.5281/zenodo.25162753} (latest \href{https://doi.org/10.5281/zenodo.25162752}{25162752}) $\cdot$ \href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v1.04}{GitHub v1.04} (17:58 UTC) $\cdot$ \href{https://hexagonmath.org/2612.01781}{Hexagon 2612.01781}
+\item \textbf{2026-12-17, 21:23 UTC} --- v2: \href{https://doi.org/10.5281/zenodo.25345486}{doi:10.5281/zenodo.25345486}
+\item \textbf{2026-12-20, 13:26 UTC} --- v3: \href{https://doi.org/10.5281/zenodo.25451464}{doi:10.5281/zenodo.25451464} $\cdot$ \href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v3}{GitHub v3}
+\item \textbf{2026-12-23, 03:17 UTC} --- v4: \href{https://doi.org/10.5281/zenodo.25550554}{doi:10.5281/zenodo.25550554} $\cdot$ \href{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v4}{GitHub v4}
+\end{itemize}}
+\footnotetext[2]{Lean~4 source: \url{https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v2.01/lean} (checked with \texttt{lake comparator} using \texttt{nanoda}~0.4.32; registered on Palomar at \url{https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000027&version=1} ). The one checked statement (for products of qubit depolarizing channels with unequal visibilities, each zero or at least $26430389/37500000$: the quadratic criterion with a constant $c\ge1/2$ very near $1/2$ holds exactly when at most two visibilities are nonzero and none exceeds $\sqrt c$, and then visibilities up to $1/\sqrt2$ give no CHSH score above~2, which extends matrix bounds in~Sections~2, 4, 6, and~8) is proved unconditionally using only Lean's three standard axioms. The results of~Sections~2--7 on capacity, distillation, superactivation, and Dicke states are not formalized as stated.}
+\setcounter{footnote}{2}
 
 \section{Introduction and overview of main results}\label{sec:1}
 
@@ -1320,7 +1324,7 @@ All capacity and obstruction claims proved above rely exclusively on analytical 
 
 
 \section*{Acknowledgments}
-This work was done overwhelmingly by AI models, under author's supervision and/or steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
+This work was done overwhelmingly by AI models, under author's supervision and steer, variously using Anthropic's Claude, OpenAI's ChatGPT and Google's Gemini. The author stands behind every result in this paper and assumes full responsibility for its correctness.
 
 \begin{thebibliography}{99}
 
