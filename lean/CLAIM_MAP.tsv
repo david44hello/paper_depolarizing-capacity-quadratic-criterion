@@ -1,0 +1,41 @@
+paper_claim	paper_section	lean_declaration	scope_class	scope_notes	comparator
+Theorem (quadratic criterion)	Section 2	DepolarizingCriterion.Paper.quadratic_criterion	PROVED	For every channel. Both forms: the inequality (1) on every power, and a pair with ratio (2) above 1/2 on some power.	yes
+The criterion on one block	Section 2.1	DepolarizingCriterion.Paper.fixed_block_criterion	PROVED	For every channel, not only for tensor powers.	yes
+The trichotomy 0, 1/2, 1	Section 2.4	DepolarizingCriterion.Paper.trichotomy	PROVED	For every channel with an input of at least one level. Each of the three values is characterized: replacement channels, all other channels of capacity zero, channels of positive capacity.	yes
+Theorem (one-way distillation at every strict CHSH violation)	Section 4	DepolarizingCriterion.Paper.distillation_of_chsh_violation	PROVED	The rate f depends on the violation only. Lean proves that it exists and gives no number.	yes
+Capacity zero exactly without a CHSH violation	Section 4.1	DepolarizingCriterion.Paper.capacity_zero_iff_no_chsh_violation	PROVED	For every power of the channel and every joint input with a finite reference.	yes
+Capacity zero exactly if all binary pairs become jointly measurable	Section 4.1	DepolarizingCriterion.Paper.capacity_zero_iff_jointly_measurable	PROVED	The theorem of Wolf, Perez-Garcia and Fernandez that the paper cites here is proved in the library.	yes
+Positive D_-> exactly with a filter of Alice	Section 4.2	DepolarizingCriterion.Paper.distillable_iff_filter	PROVED	The filter acts on finitely many copies, and its output violates the CHSH inequality.	yes
+Positive D_-> exactly if the channel of the state has positive capacity	Section 4.2	DepolarizingCriterion.Paper.distillable_iff_channel_capacity	PROVED	The channel exists for every state, and a filter of Alice that succeeds with positive probability leaves its normalized Choi matrix.	yes
+The threshold two is sharp	Section 4.3	DepolarizingCriterion.Paper.chsh_threshold_sharp	PROVED	For every product state.	yes
+A capacity bound that depends on the CHSH value only	Section 4.4	DepolarizingCriterion.Paper.capacity_of_chsh_violation	PROVED	The bound f depends on the violation only. Lean proves that it exists. The printed way to compute one is not formalized.	yes
+PPT and antidegradable channels	Section 5	DepolarizingCriterion.Paper.capacity_zero_of_ppt_or_antidegradable	PROVED	Every power satisfies (1), and the capacity is zero.	yes
+Superactivation with R = 763/1296	Section 5	DepolarizingCriterion.Paper.superactivation	PROVED	The PPT channel has the printed Choi matrix J, and the product has positive capacity.	yes
+The depolarizing channel	Section 6	DepolarizingCriterion.Paper.depolChannel_apply	PROVED	The Kraus operators give the printed formula.	yes
+One and two uses	Section 6.1	DepolarizingCriterion.Paper.one_and_two_uses	PROVED	For 0 < t < 1 and every unit base vector, the maximum over the unit vectors orthogonal to it is t^2.	yes
+Repetition subspaces	Section 6.2	DepolarizingCriterion.Paper.repetition_subspace	PROVED	For n >= 1 uses: the maximum R_n^rep for 0 < t < 1, the bound 1/2 for 0 <= t <= 1/sqrt 2, the values at t = 1/sqrt 2, and the formula for n = 3.	yes
+Local rotations and fixed spectators keep the bound	Section 6.2	DepolarizingCriterion.Paper.rotations_and_spectators	PROVED	For any two inputs the ratio does not change under unitary matrices on the single sites and a fixed unit vector as input of any further channel. So the bound 1/2 for repetition subspaces stays.	yes
+Proposition on product bases	Section 6.3	DepolarizingCriterion.Paper.product_base_factor_removal	PROVED	For 0 <= t <= 1/sqrt 2 and unit vectors as factors, for one and for two uses beside an arbitrary channel.	yes
+For 0 <= t <= 1/sqrt 2, a shortest violation has no factor on one or two sites	Section 6.3	DepolarizingCriterion.Paper.shortest_violation_no_small_factor	PROVED	For any one or two sites, also if they are not neighbours.	yes
+For 0 <= t <= 1/sqrt 2, products of single sites and pairs give no violation	Section 6.3	DepolarizingCriterion.Paper.product_of_small_factors	PROVED	For every unit vector orthogonal to the base vector.	yes
+The pair of W states	Section 6.4	DepolarizingCriterion.Paper.w_state_pair	PROVED	The exact ratio, its value 1109/2205 at t = 1/sqrt 2, the bracket of the crossing, and positive capacity above it.	yes
+The integer certificate	Sections 6.5 and 6.6	DepolarizingCriterion.Paper.integer_certificate	PROVED	G, H and the positive gap have the printed values, and R - 1/2 lies in the printed interval.	yes
+The capacity of the depolarizing channel	Section 6.5	DepolarizingCriterion.Paper.depolarizing_capacity	PROVED	Positive for a total Pauli error probability p <= 0.22139222, zero for 1/4 <= p <= 3/4.	yes
+Werner states without a CHSH violation	Section 6.5	DepolarizingCriterion.Paper.werner_distillation_without_violation	PROVED	For 26430389/37500000 <= t <= 1/sqrt 2. The Werner states are written with the Bell state (|00> + |11>)/sqrt 2.	yes
+First order for adjacent Dicke pairs	Section 7.1	DepolarizingCriterion.Paper.dicke_first_order	PROVED	For fixed 0 < t < 1 and every bounded offset k - n/2.	yes
+Second order for adjacent Dicke pairs	Section 7.2	DepolarizingCriterion.Paper.dicke_second_order	PROVED	For t = 1/sqrt 2 + O(1/n) and every bounded offset.	yes
+The value at the threshold	Section 7.2	DepolarizingCriterion.Paper.dicke_at_threshold	PROVED	2 R_n(1/sqrt 2) = 1 - 2/n^2 + o(1/n^2).	yes
+The local law	Section 7.2	DepolarizingCriterion.Paper.dicke_local_law	PROVED	The limit 8 sqrt 2 h - 2.	yes
+Exactly one crossing	Section 7.2	DepolarizingCriterion.Paper.dicke_crossing_unique	PROVED	For every n and every k < n.	yes
+The crossing law	Section 7.2	DepolarizingCriterion.Paper.dicke_crossing_law	PROVED	t_n = 1/sqrt 2 + 1/(4 sqrt 2 n) + o(1/n), and t_n > 1/sqrt 2 for all large n.	yes
+The coding theorem of Lloyd, Shor and Devetak, direct part	cited in Section 1	DepolarizingCriterion.le_quantumCapacity_of_coherentInfo	PROVED	The capacity is at least the coherent information of any pure input for l >= 1 uses, divided by l. This is the part that the proofs need. The converse is not needed and not formalized.	no
+The formula of Devetak and Winter, direct part	cited in Section 4	DepolarizingCriterion.le_distillableTo_of_instrument	PROVED	D_-> is at least the average coherent information after any measurement of Alice on l >= 1 copies, divided by l. The converse is not needed and not formalized.	no
+Encoding and decoding keep the bound	Section 2.1	DepolarizingCriterion.quadBound_encode_decode	PROVED	For every constant c >= 0.	no
+The common constant max(1/2, R_infinity)	Section 2.4	DepolarizingCriterion.quadBound_max_rInfty	PROVED	Also 0 <= R_infinity <= 1.	no
+Joint measurability and CHSH (Wolf, Perez-Garcia and Fernandez)	Section 4.1	DepolarizingCriterion.jointlyMeasurable_iff_trace_chshOp_le_two	PROVED	A published theorem that the paper cites. It is proved here.	no
+An extension of Section 6 to unequal visibilities	not in the paper	BlockThreshold.depolarizing_block_threshold	PROVED	Products of depolarizing channels with different visibilities. This theorem was the compared statement of an earlier version of these files.	no
+The Gaussian mode, the receiver and the Gaussian input lemma	Sections 2.2, 2.3 and 3		NOT FORMALIZED	The Lean proof of the criterion does not go through an oscillator, so it does not need them. Some of the integrals are used.	no
+Numbers for the rate of distillation	Section 4.3		NOT FORMALIZED	The constants p_delta and c_0 and the formula f = p_delta c_0/(2 m_delta).	no
+The rate that can be computed in principle	Section 4.4		NOT FORMALIZED	The search for the block length N_blk by quantifier elimination and the bound with (delta^2/512)^N_blk.	no
+Bell inequalities with many settings	Section 6.5		NOT FORMALIZED	A cited remark on the same Werner states.	no
+Numbers for single block lengths	Section 7 and Appendix A.2		NOT FORMALIZED	The plotted values for n <= 31 and the numerical crossings for some lengths up to 201.	no
