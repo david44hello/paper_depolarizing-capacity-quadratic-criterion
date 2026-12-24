@@ -17,6 +17,8 @@ Lean 4 source: https://github.com/david44hello/paper_depolarizing-capacity-quadr
 
 Theorem numbers as in version 5 of the paper.
 
+Palomar entry: https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000027&version=2
+
 Blog and proof news: https://mathpreprints.org/u/davegoel/lean/repo/paper_depolarizing-capacity-quadratic-criterion/
 
 ## Contents
