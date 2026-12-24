@@ -1,0 +1,34 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import RegistrySolution
+
+#print axioms DepolarizingCriterion.Paper.quadratic_criterion
+#print axioms DepolarizingCriterion.Paper.fixed_block_criterion
+#print axioms DepolarizingCriterion.Paper.trichotomy
+#print axioms DepolarizingCriterion.Paper.distillation_of_chsh_violation
+#print axioms DepolarizingCriterion.Paper.capacity_zero_iff_no_chsh_violation
+#print axioms DepolarizingCriterion.Paper.capacity_zero_iff_jointly_measurable
+#print axioms DepolarizingCriterion.Paper.distillable_iff_filter
+#print axioms DepolarizingCriterion.Paper.distillable_iff_channel_capacity
+#print axioms DepolarizingCriterion.Paper.chsh_threshold_sharp
+#print axioms DepolarizingCriterion.Paper.capacity_of_chsh_violation
+#print axioms DepolarizingCriterion.Paper.capacity_zero_of_ppt_or_antidegradable
+#print axioms DepolarizingCriterion.Paper.superactivation
+#print axioms DepolarizingCriterion.Paper.depolChannel_apply
+#print axioms DepolarizingCriterion.Paper.one_and_two_uses
+#print axioms DepolarizingCriterion.Paper.repetition_subspace
+#print axioms DepolarizingCriterion.Paper.rotations_and_spectators
+#print axioms DepolarizingCriterion.Paper.product_base_factor_removal
+#print axioms DepolarizingCriterion.Paper.shortest_violation_no_small_factor
+#print axioms DepolarizingCriterion.Paper.product_of_small_factors
+#print axioms DepolarizingCriterion.Paper.w_state_pair
+#print axioms DepolarizingCriterion.Paper.integer_certificate
+#print axioms DepolarizingCriterion.Paper.depolarizing_capacity
+#print axioms DepolarizingCriterion.Paper.werner_distillation_without_violation
+#print axioms DepolarizingCriterion.Paper.dicke_first_order
+#print axioms DepolarizingCriterion.Paper.dicke_second_order
+#print axioms DepolarizingCriterion.Paper.dicke_at_threshold
+#print axioms DepolarizingCriterion.Paper.dicke_local_law
+#print axioms DepolarizingCriterion.Paper.dicke_crossing_unique
+#print axioms DepolarizingCriterion.Paper.dicke_crossing_law

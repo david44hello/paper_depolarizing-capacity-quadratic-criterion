@@ -1,0 +1,294 @@
+version: v0.4
+project:
+  name: >-
+    A quadratic criterion for the quantum capacity, CHSH violations and the depolarizing channel
+  description: >-
+    Lean proves the main theorems of the source paper for channels between matrix algebras of finite dimension. The
+    unassisted quantum capacity Q is defined by codes and the one-way distillable entanglement D_-> by protocols. No
+    published theorem is a hypothesis: the direct parts of the coding theorem of Lloyd, Shor and Devetak and of the
+    formula of Devetak and Winter for D_-> are proved in the library. (Section 2) Q is zero exactly when the adjoint
+    Phi of every tensor power n >= 1 satisfies 2 Phi(Z) Phi(Z)* <= Phi(Z Z* + Z* Z) for every output matrix Z, and Q is
+    positive exactly when some power has an orthonormal pair of inputs with a transition ratio R above 1/2
+    (quadratic_criterion). On one block the inequality says that R <= 1/2 for every orthonormal pair
+    (fixed_block_criterion). If the input has at least one level, the supremum of R over all blocks is 0 exactly for
+    replacement channels, 1/2 exactly for all other channels with Q = 0, and 1 exactly for Q > 0 (trichotomy).
+    (Section 4) For every delta > 0 there is f > 0, independent of the dimensions, such that every state with a CHSH
+    value of at least 2 + delta has D_-> >= f and D_<- >= f (distillation_of_chsh_violation). The same holds for the
+    capacity of a channel that permits such a value on one use (capacity_of_chsh_violation). Q = 0 holds exactly when
+    no power n >= 1 of the channel permits a CHSH violation (capacity_zero_iff_no_chsh_violation), and exactly when the
+    adjoint of every such power makes every pair of binary measurements jointly measurable
+    (capacity_zero_iff_jointly_measurable). D_-> is positive exactly when a filter of Alice on finitely many copies
+    leaves a CHSH violation (distillable_iff_filter), and exactly when the channel that belongs to the state has
+    positive capacity; the state is the output of this channel on one half of a pure state whose Schmidt rank is the
+    input dimension of the channel (distillable_iff_channel_capacity). A product state has the CHSH value 2 and both rates are 0
+    (chsh_threshold_sharp). (Section 5) PPT channels and antidegradable channels have capacity zero
+    (capacity_zero_of_ppt_or_antidegradable). For a PPT channel on 2 x 64 levels with an explicit normalized Choi
+    matrix and the antidegradable erasure channel on 64 levels with erasure probability 1/2, one use of the product
+    with an encoder and a decoder reaches R = 763/1296, and the product has positive capacity (superactivation). (Section 6) For the qubit depolarizing channel D_t(A) =
+    t A + (1 - t) Tr(A) I/2, 0 <= t <= 1 (depolChannel_apply): for 0 < t < 1 and every unit base vector, the maximum of R over the
+    unit vectors orthogonal to it is t^2, for one use and for two uses (one_and_two_uses). For n >= 1 uses and 0 < t <
+    1 the maximum of R over the orthonormal pairs in the repetition subspace is computed, and for 0 <= t <= 1/sqrt 2
+    every such pair has R <= 1/2 (repetition_subspace). Unitary matrices on the single qubits and a fixed unit vector as input of a further
+    channel do not change R for 0 <= t <= 1 (rotations_and_spectators). For 0 <= t <= 1/sqrt 2, unit factors on one or two qubits can
+    be removed from a product base without a change of the largest ratio (product_base_factor_removal), the base
+    vector of a shortest violation has no such factor (shortest_violation_no_small_factor), and unit base vectors
+    that are products of such factors give R <= 1/2 with every unit vector orthogonal to them (product_of_small_factors). For three uses the pair of W states has an
+    explicit ratio that crosses 1/2 between t = 0.70481340058505 and t = 0.70481340058506, below 1/sqrt 2
+    (w_state_pair). An integer certificate gives R > 1/2 at the total Pauli error probability 0.22139222
+    (integer_certificate). So Q > 0 for every error probability p <= 0.22139222, and Q = 0 for 1/4 <= p <= 3/4
+    (depolarizing_capacity). The Werner states with 26430389/37500000 <= t <= 1/sqrt 2 have the CHSH value 2 and
+    positive one-way distillable entanglement (werner_distillation_without_violation). (Section 7) For the Dicke
+    states with k and k + 1 excitations, k - n/2 bounded: the expansions of 2 R_n(t) of first order for fixed 0 < t <
+    1 (dicke_first_order) and of second order near 1/sqrt 2 (dicke_second_order), the value 1 - 2/n^2 + o(1/n^2) at t
+    = 1/sqrt 2 (dicke_at_threshold), the limit law on the scale 1/n (dicke_local_law), exactly one crossing in 0 < t < 1 for
+    every n and k < n (dicke_crossing_unique), and its position 1/sqrt 2 + 1/(4 sqrt 2 n) + o(1/n) (dicke_crossing_law).
+  authors: [Dave Goel]
+  license: Apache-2.0
+  responsible_maintainers: [Dave Goel]
+classification:
+  arxiv: [quant-ph, cs.IT]
+  msc2020: [81P45, 94A40, 81P40]
+sources:
+- title: "A Universal Quadratic Criterion and Three-Use Witness Prove Positive Depolarizing Capacity and Dimension-Free Distillation"
+  authors: [Dave Goel]
+  id: 10.5281/zenodo.25162752
+  type: paper
+  location: https://doi.org/10.5281/zenodo.25162752
+  relationship: formalizes
+  note: >-
+    Preprint. 10.5281/zenodo.25162752 is the concept DOI for all versions. The compared statements follow the text of
+    version 4, Sections 2, 4, 5, 6 and 7.
+- title: "The private classical capacity and quantum capacity of a quantum channel"
+  authors: [Igor Devetak]
+  id: 10.1109/TIT.2004.839515
+  type: paper
+  location: https://doi.org/10.1109/TIT.2004.839515
+  relationship: other
+  note: >-
+    IEEE Trans. Inform. Theory 51 (2005), 44-55. The coding theorem for the quantum capacity, by Lloyd, Shor and
+    Devetak. The library proves its direct part, so it is not a hypothesis.
+- title: "Capacity of the noisy quantum channel"
+  authors: [Seth Lloyd]
+  id: 10.1103/PhysRevA.55.1613
+  type: paper
+  location: https://doi.org/10.1103/PhysRevA.55.1613
+  relationship: other
+  note: >-
+    Phys. Rev. A 55 (1997), 1613-1622. The same theorem.
+- title: "Distillation of secret key and entanglement from quantum states"
+  authors: [Igor Devetak, Andreas Winter]
+  id: 10.1098/rspa.2004.1372
+  type: paper
+  location: https://doi.org/10.1098/rspa.2004.1372
+  relationship: other
+  note: >-
+    Proc. R. Soc. A 461 (2005), 207-235. Theorem 13 of arXiv:quant-ph/0306078v1, the formula for one-way distillation.
+    The library proves its direct part, so it is not a hypothesis.
+- title: "On quantum fidelities and channel capacities"
+  authors: [Howard Barnum, Emanuel Knill, Michael A. Nielsen]
+  id: 10.1109/18.850671
+  type: paper
+  location: https://doi.org/10.1109/18.850671
+  relationship: background
+  note: >-
+    IEEE Trans. Inform. Theory 46 (2000), 1317-1329. The capacity here is defined with the fidelity of the worst pure
+    state. This paper compares such definitions.
+- title: "Measurements incompatible in quantum theory cannot be measured jointly in any other no-signaling theory"
+  authors: [Michael M. Wolf, David Perez-Garcia, Carlos Fernandez]
+  id: 10.1103/PhysRevLett.103.230402
+  type: paper
+  location: https://doi.org/10.1103/PhysRevLett.103.230402
+  relationship: background
+  note: >-
+    Phys. Rev. Lett. 103 (2009), 230402. Two binary measurements are jointly measurable exactly if they give no CHSH
+    violation. The library proves this, so it is not a hypothesis.
+related_formalizations:
+- id: https://github.com/david44hello/paper_depolarizing-capacity-quadratic-criterion/tree/v2.01/lean
+  relationship: builds-on
+  note: >-
+    The Lean files of an earlier version of the same paper. Their compared theorem on unequal visibilities is still
+    proved in the library and is not compared here. The definitions of channels and ratios and several matrix
+    computations are kept. The capacity, distillable entanglement, the coding bounds, the proofs of Sections 2 and 4
+    and the asymptotics of Section 7 are new.
+prover:
+  name: Lean
+  version: v4.35.0
+dependencies:
+- name: mathlib
+  version: v4.35.0
+artifacts:
+  lean_root: .
+  lean_toolchain: lean-toolchain
+  lakefile: lakefile.toml
+  lake_manifest: lake-manifest.json
+  challenge_module: RegistryChallenge
+  solution_module: RegistrySolution
+  comparator_config: comparator.json
+  verification_script: scripts/check.sh
+  readme: README.md
+  reading_guide: WHAT_TO_READ.md
+  claim_map: CLAIM_MAP.tsv
+  axiom_probe: PrintAxioms.lean
+  frozen_manifest: FROZEN_STATEMENTS_SHA256SUMS
+summary:
+  title: >-
+    A quadratic criterion for the quantum capacity, CHSH violations and the depolarizing channel
+  abstract: >-
+    Machine-checked proofs of the main theorems of the source paper: a matrix inequality that decides whether the
+    quantum capacity of a channel is zero, the three possible values 0, 1/2 and 1 of the supremum of the transition
+    ratio over all blocks (for an input of at least one level), a rate of one-way distillation for every CHSH
+    violation that does not depend on the dimensions, an explicit example of superactivation, positive capacity of the
+    qubit depolarizing channel up to the total Pauli error probability 0.22139222, and the asymptotics of the crossing
+    for adjacent Dicke states. No published theorem is assumed. The direct parts of the coding theorem for the quantum
+    capacity and of the formula of Devetak and Winter are proved in the library.
+status:
+  scope: >-
+    The twenty-nine compared theorems state the main theorems of Sections 2, 4, 5, 6 and 7 of the paper. No step of
+    the paper and no published theorem is a hypothesis. Of the coding theorem and of the formula of Devetak and Winter
+    the library proves the direct parts, which are all that is needed. Not formalized are the Gaussian mode and the
+    receiver of Sections 2.2 and 2.3 and the Gaussian input lemma of Section 3, which these proofs do not need, the
+    numbers for the rates in Sections 4.3 and 4.4 together with the search for a block length by quantifier
+    elimination, the remark on Bell inequalities with many settings, and the numerical values of Section 7 and
+    Appendix A.2. CLAIM_MAP.tsv lists all of this.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+  - method: agent
+    models: [Claude, Gemini, ChatGPT]
+    tool_setup: "Written with the help of AI: Claude, Gemini and ChatGPT wrote the Lean files."
+fidelity:
+  divergences: >-
+    Lean proves that the rates f of Sections 4.3 and 4.4 exist and gives no numbers. The theorem on Section 4 is
+    stated for every delta > 0. It has content for delta <= 2 sqrt 2 - 2, because no state has a larger CHSH value.
+    The capacity is the supremum of the rates of codes that return every pure state with fidelity close to 1. The
+    protocols for D_-> have one Kraus operator for each outcome of Alice, which is no restriction. Capacities and
+    rates are values in [0, infinity]. Little-o terms are written as limits. Section 7 is stated for every sequence
+    k_n with a bounded offset k_n - n/2. The theorem of Section 6.3 on removed factors is stated for the ratio over
+    all unit vectors, as printed. The coding theorem and the formula for one-way distillation are cited in the paper,
+    and their direct parts are proved here. The proofs of Sections 2, 4 and 7 differ from the printed ones.
+    WHAT_TO_READ.md has the details.
+review:
+  status: agent-reviewed
+  reviewers: [Claude]
+  notes: "Claude compared each Lean statement in this entry with the paper. Lean's kernel and lake comparator checked the proofs."
+alignment:
+  namespace: DepolarizingCriterion
+  statements:
+  - source: "Theorem (quadratic criterion), Section 2. For every channel. Both forms: the inequality (1) on every power n >= 1, and an orthonormal pair with ratio (2) above 1/2 on some power n >= 1."
+    lean: DepolarizingCriterion.Paper.quadratic_criterion
+    module: RegistryChallenge
+    status: proved
+  - source: "The criterion on one block, Section 2.1. For every channel, not only for tensor powers."
+    lean: DepolarizingCriterion.Paper.fixed_block_criterion
+    module: RegistryChallenge
+    status: proved
+  - source: "The trichotomy 0, 1/2, 1, Section 2.4. For every channel with an input of at least one level. Each of the three values is characterized: replacement channels, all other channels of capacity zero, channels of positive capacity."
+    lean: DepolarizingCriterion.Paper.trichotomy
+    module: RegistryChallenge
+    status: proved
+  - source: "Theorem (one-way distillation at every strict CHSH violation), Section 4. The rate f depends on the violation only. Lean proves that it exists and gives no number."
+    lean: DepolarizingCriterion.Paper.distillation_of_chsh_violation
+    module: RegistryChallenge
+    status: proved
+  - source: "Capacity zero exactly if no power n >= 1 permits a CHSH violation, Section 4.1. For every power n >= 1 of the channel and every joint input with a finite reference."
+    lean: DepolarizingCriterion.Paper.capacity_zero_iff_no_chsh_violation
+    module: RegistryChallenge
+    status: proved
+  - source: "Capacity zero exactly if the adjoint of every power n >= 1 makes all binary pairs jointly measurable, Section 4.1. The theorem of Wolf, Perez-Garcia and Fernandez that the paper cites here is proved in the library."
+    lean: DepolarizingCriterion.Paper.capacity_zero_iff_jointly_measurable
+    module: RegistryChallenge
+    status: proved
+  - source: "Positive D_-> exactly if a filter of Alice on finitely many copies leaves a CHSH violation, Section 4.2. The filter acts on n >= 1 copies and succeeds with positive probability, and its normalized output violates the CHSH inequality."
+    lean: DepolarizingCriterion.Paper.distillable_iff_filter
+    module: RegistryChallenge
+    status: proved
+  - source: "Positive D_-> exactly if the channel of the state has positive capacity, Section 4.2. The state is the output of the channel on one half of a pure state whose Schmidt rank is the input dimension of the channel. Such a channel exists for every state, and a filter of Alice that succeeds with positive probability leaves its normalized Choi matrix."
+    lean: DepolarizingCriterion.Paper.distillable_iff_channel_capacity
+    module: RegistryChallenge
+    status: proved
+  - source: "The threshold two is sharp, Section 4.3. For every product state."
+    lean: DepolarizingCriterion.Paper.chsh_threshold_sharp
+    module: RegistryChallenge
+    status: proved
+  - source: "A capacity bound that depends on the CHSH value only, Section 4.4. The bound f depends on the violation only. Lean proves that it exists. The printed way to compute one is not formalized."
+    lean: DepolarizingCriterion.Paper.capacity_of_chsh_violation
+    module: RegistryChallenge
+    status: proved
+  - source: "PPT and antidegradable channels, Section 5. Every power n >= 1 satisfies (1), and the capacity is zero."
+    lean: DepolarizingCriterion.Paper.capacity_zero_of_ppt_or_antidegradable
+    module: RegistryChallenge
+    status: proved
+  - source: "Superactivation with R = 763/1296, Section 5. The PPT channel has the printed normalized Choi matrix J. One use of the product with an encoder and a decoder has this ratio, and the product has positive capacity."
+    lean: DepolarizingCriterion.Paper.superactivation
+    module: RegistryChallenge
+    status: proved
+  - source: "The depolarizing channel, Section 6. For 0 <= t <= 1 the Kraus operators give the printed formula."
+    lean: DepolarizingCriterion.Paper.depolChannel_apply
+    module: RegistryChallenge
+    status: proved
+  - source: "One and two uses, Section 6.1. For 0 < t < 1 and every unit base vector, the maximum over the unit vectors orthogonal to it is t^2."
+    lean: DepolarizingCriterion.Paper.one_and_two_uses
+    module: RegistryChallenge
+    status: proved
+  - source: "Repetition subspaces, Section 6.2. For n >= 1 uses and orthonormal pairs in the subspace: the maximum R_n^rep for 0 < t < 1, the bound 1/2 for 0 <= t <= 1/sqrt 2, the values at t = 1/sqrt 2, and the formula for n = 3."
+    lean: DepolarizingCriterion.Paper.repetition_subspace
+    module: RegistryChallenge
+    status: proved
+  - source: "Local rotations and fixed spectators keep the bound, Section 6.2. For 0 <= t <= 1 and any two inputs the ratio does not change under unitary matrices on the single sites and a fixed unit vector as input of any further channel. So the bound 1/2 for repetition subspaces stays."
+    lean: DepolarizingCriterion.Paper.rotations_and_spectators
+    module: RegistryChallenge
+    status: proved
+  - source: "Proposition on product bases, Section 6.3. For 0 <= t <= 1/sqrt 2 and unit vectors as factors, for one and for two uses beside an arbitrary channel."
+    lean: DepolarizingCriterion.Paper.product_base_factor_removal
+    module: RegistryChallenge
+    status: proved
+  - source: "For 0 <= t <= 1/sqrt 2, a shortest violation has no factor on one or two sites, Section 6.3. For any one or two sites, also if they are not neighbours."
+    lean: DepolarizingCriterion.Paper.shortest_violation_no_small_factor
+    module: RegistryChallenge
+    status: proved
+  - source: "For 0 <= t <= 1/sqrt 2, products of single sites and pairs give no violation, Section 6.3. For every unit base vector and every unit vector orthogonal to it."
+    lean: DepolarizingCriterion.Paper.product_of_small_factors
+    module: RegistryChallenge
+    status: proved
+  - source: "The pair of W states, Section 6.4. The exact ratio for 0 < t < 1, its value 1109/2205 at t = 1/sqrt 2, the bracket of the crossing, and positive capacity above it."
+    lean: DepolarizingCriterion.Paper.w_state_pair
+    module: RegistryChallenge
+    status: proved
+  - source: "The integer certificate, Sections 6.5 and 6.6. G, H and the positive gap have the printed values, and R - 1/2 lies in the printed interval."
+    lean: DepolarizingCriterion.Paper.integer_certificate
+    module: RegistryChallenge
+    status: proved
+  - source: "The capacity of the depolarizing channel, Section 6.5. Positive for a total Pauli error probability p <= 0.22139222, zero for 1/4 <= p <= 3/4."
+    lean: DepolarizingCriterion.Paper.depolarizing_capacity
+    module: RegistryChallenge
+    status: proved
+  - source: "Werner states without a CHSH violation, Section 6.5. For 26430389/37500000 <= t <= 1/sqrt 2. The Werner states are written with the Bell state (|00> + |11>)/sqrt 2."
+    lean: DepolarizingCriterion.Paper.werner_distillation_without_violation
+    module: RegistryChallenge
+    status: proved
+  - source: "First order for adjacent Dicke pairs, Section 7.1. For fixed 0 < t < 1 and every bounded offset k - n/2."
+    lean: DepolarizingCriterion.Paper.dicke_first_order
+    module: RegistryChallenge
+    status: proved
+  - source: "Second order for adjacent Dicke pairs, Section 7.2. For visibilities 0 <= t_n <= 1 with t_n = 1/sqrt 2 + O(1/n) and every bounded offset k - n/2."
+    lean: DepolarizingCriterion.Paper.dicke_second_order
+    module: RegistryChallenge
+    status: proved
+  - source: "The value at the threshold, Section 7.2. For every bounded offset k - n/2: 2 R_n(1/sqrt 2) = 1 - 2/n^2 + o(1/n^2)."
+    lean: DepolarizingCriterion.Paper.dicke_at_threshold
+    module: RegistryChallenge
+    status: proved
+  - source: "The local law, Section 7.2. For every bounded offset k - n/2 and visibilities 0 <= t_n <= 1 with n (t_n - 1/sqrt 2) -> h, the numbers n^2 (2 R_n(t_n) - 1) have the limit 8 sqrt 2 h - 2."
+    lean: DepolarizingCriterion.Paper.dicke_local_law
+    module: RegistryChallenge
+    status: proved
+  - source: "Exactly one crossing, Section 7.2. For every n and every k < n, among the visibilities 0 < t < 1."
+    lean: DepolarizingCriterion.Paper.dicke_crossing_unique
+    module: RegistryChallenge
+    status: proved
+  - source: "The crossing law, Section 7.2. For every bounded offset k - n/2 the crossing is t_n = 1/sqrt 2 + 1/(4 sqrt 2 n) + o(1/n), and t_n > 1/sqrt 2 for all large n."
+    lean: DepolarizingCriterion.Paper.dicke_crossing_law
+    module: RegistryChallenge
+    status: proved
